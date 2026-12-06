@@ -2,15 +2,15 @@
 cask "mangohud-fps-switch" do
   depends_on :linux
 
-  version "0.2.1"
+  version "0.2.2"
 
   on_linux do
     on_arm do
-      sha256 "85e2f9ee8a8496eacd8447d057ceebc73f3020434473be89965c28b5c475405c"
+      sha256 "ccd3f400cb44f9c382a7627634e9dcf1121dd05d423e3382046ac17748c2f4b4"
       url "https://github.com/s3r3nity-labs/mangohud-fps-switch/releases/download/v#{version}/mangohud-fps-switch_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b289f16d53baeb4f0f3ad27acbd5b74d3a02b1ea57845348d382924054e3aaab"
+      sha256 "6e60263ac2005ebbb746165f2a68604567eebb149075d84a67d2f423daac8721"
       url "https://github.com/s3r3nity-labs/mangohud-fps-switch/releases/download/v#{version}/mangohud-fps-switch_linux_amd64.tar.gz"
     end
   end
