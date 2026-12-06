@@ -2,15 +2,15 @@
 cask "gacha-wish-url" do
   depends_on :linux
 
-  version "0.1.0"
+  version "0.1.1"
 
   on_linux do
     on_arm do
-      sha256 "f3c7cd20988f7334b35346e5ac48f82e3e8e1a237b193f2ebfa28eb0b11cf73e"
+      sha256 "977ab7ad85031581360bf0443e537c9b41f966e27040eb8f0510faf75cf29976"
       url "https://github.com/s3r3nity-labs/gacha-wish-url/releases/download/v#{version}/gacha-wish-url_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "124cf98ca84cf03111182c88dbe58bb6dc2bb682c88cbf1761415fe0ce4d7cad"
+      sha256 "3ae63e9e763801b858451241229cf5e5ba5a4e06f881b598102ad0ee18a5da43"
       url "https://github.com/s3r3nity-labs/gacha-wish-url/releases/download/v#{version}/gacha-wish-url_linux_amd64.tar.gz"
     end
   end
