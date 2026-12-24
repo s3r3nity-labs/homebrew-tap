@@ -2,15 +2,15 @@
 cask "linux-home-cloud-storage-sync" do
   depends_on :linux
 
-  version "0.6.5"
+  version "0.6.6"
 
   on_linux do
     on_arm do
-      sha256 "66ce224b02e7d1e97da0bf0f95fb62323862b2f6fc070c75b4228c88aa6e532a"
+      sha256 "81d496f392c771047f93633689c39598a0bb49621dd63aff4ef94575ba7923bc"
       url "https://github.com/s3r3nity-labs/linux-home-cloud-storage-sync/releases/download/v#{version}/linux-home-cloud-storage-sync_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "58bf2565d7d962bba61847597001be0e82dd094b54d270a2371cb4ef6ed070ad"
+      sha256 "f2ea9c4a8825b16ea10a0802c0a7a869a68987970a809e5c7ea7f2b82e27309a"
       url "https://github.com/s3r3nity-labs/linux-home-cloud-storage-sync/releases/download/v#{version}/linux-home-cloud-storage-sync_linux_amd64.tar.gz"
     end
   end
